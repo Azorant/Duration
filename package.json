@@ -1,0 +1,40 @@
+{
+  "name": "@azorant/time",
+  "version": "1.0.0",
+  "description": "Convert between a timestamp/duration and milliseconds",
+  "main": "./dist/index.cjs",
+  "type": "module",
+  "scripts": {
+    "test": "tsx src/index.test.ts",
+    "build": "tsdown",
+    "prebuild": "pnpm run test",
+    "prepublish": "pnpm run build"
+  },
+  "keywords": [
+    "timestamp",
+    "duration"
+  ],
+  "author": "Azorant <azorant@eris.gg>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Azorant/Time.git"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@10.29.3",
+  "devDependencies": {
+    "@arethetypeswrong/core": "^0.18.2",
+    "@types/node": "^25.4.0",
+    "tsdown": "^0.21.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.cts"
+}
